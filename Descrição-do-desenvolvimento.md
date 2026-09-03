@@ -100,10 +100,7 @@ O BoxShadow cria uma sombra ao redor de determinados elementos. No código ele �
 ## ScrollController
 O ScrollController, permite controlar a rolagem do conteúdo, e o PageController, que controla o carrossel. Os dois são liberados no método dispose() para evitar que continuem ocupando memória depois que a tela deixar de ser utilizada.
 
-
-
-
-
+# Tela Inicial
 
 
 
