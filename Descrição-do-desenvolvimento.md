@@ -101,15 +101,20 @@ O BoxShadow cria uma sombra ao redor de determinados elementos. No código ele �
 O ScrollController, permite controlar a rolagem do conteúdo, e o PageController, que controla o carrossel. Os dois são liberados no método dispose() para evitar que continuem ocupando memória depois que a tela deixar de ser utilizada.
 
 # Tela Inicial
+<img width="1131" height="1600" alt="WhatsApp Image 2026-09-03 at 07 20 05" src="https://github.com/user-attachments/assets/286e92fa-8553-46df-a06a-1b37f62a1d93" />
+Na tela inicial do aplicativo, o usuário poderá escolher uma das seguintes opções presentes na tela: a hirtória do filme; curiosidades da criação do filme e sua longa metragem em si, como referências; o elenco do filme, vulgo atores principais, coadjuvantes, roteristas e diretor; e os créditos, de nós desenvolvedores do aplicativo e do jogo.
 
+# História
+<img width="1131" height="1600" alt="WhatsApp Image 2026-09-03 at 07 20 05 (1)" src="https://github.com/user-attachments/assets/17caad23-2d12-4f5a-a123-b1e2f6d012e8" />
+Na tela de história do filme, o usuário terá total acesso ao resumo, sinopse e enredo do filme "Querida, encolhi as crianças", para que antes de jogar nossa produção, o usuário esteja situado no universo em que o jogo se passa, onde experimentos científicos são feitos sem segurança em casa.
 
+# Curiosidades
+<img width="1131" height="1600" alt="WhatsApp Image 2026-09-03 at 07 20 05 (2)" src="https://github.com/user-attachments/assets/ab3bd6dc-51ef-45d9-a4a4-549d6a7b269b" />
+Na tela de curiosidades, o usuário do aplicativo, conseguirá ver tudo de inusitado do filme, como ele foi produzido, e referências presentes no longa metragem. 
 
-
-
-
-
-
-
+# Créditos
+<img width="1131" height="1600" alt="WhatsApp Image 2026-09-03 at 07 20 05 (3)" src="https://github.com/user-attachments/assets/a1ac080e-948a-4f5c-b453-2df8fe269324" />
+Na tela de créditos, o usuário verá os produtores, tanto do aplicativo mobile, quanto do jogo do filme "Querida, encolhi as crianças".
 
 
 
