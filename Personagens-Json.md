@@ -50,14 +50,6 @@
     "imagem": sabor
   },
   {
-    "id": 7,
-    "nome": "Diane Szalinski",
-    "ator": "Marcia Strassman",
-    "descricao": "Esposa de Wayne e mãe das crianças Szalinski. Ela participa da busca pelos filhos.",
-    "principal": false,
-    "imagem": sabor
-  },
-  {
     "id": 8,
     "nome": "Russ Thompson",
     "ator": "Matt Frewer",
