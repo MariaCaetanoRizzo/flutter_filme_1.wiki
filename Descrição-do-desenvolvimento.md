@@ -102,10 +102,12 @@ O ScrollController, permite controlar a rolagem do conteúdo, e o PageController
 
 # Tela Inicial
 <img width="756" height="1345" alt="WhatsApp Image 2026-09-21 at 20 57 02 (1)" src="https://github.com/user-attachments/assets/edc0134f-90fe-4b2f-bec5-fce673907671" />
+
 Na tela inicial do aplicativo, o usuário poderá escolher uma das seguintes opções presentes na tela: a hirtória do filme; curiosidades da criação do filme e sua longa metragem em si, como referências; o elenco do filme, vulgo atores principais, coadjuvantes, roteristas e diretor; e os créditos, de nós desenvolvedores do aplicativo e do jogo.
 
 # História
 <img width="946" height="1600" alt="WhatsApp Image 2026-09-21 at 20 57 02" src="https://github.com/user-attachments/assets/f5495d01-e89e-4dd0-b167-3b6b4ca66635" />
+
 Na tela de história do filme, o usuário terá total acesso ao resumo, sinopse e enredo do filme "Querida, encolhi as crianças", para que antes de jogar nossa produção, o usuário esteja situado no universo em que o jogo se passa, onde experimentos científicos são feitos sem segurança em casa.
 
 # Curiosidades
