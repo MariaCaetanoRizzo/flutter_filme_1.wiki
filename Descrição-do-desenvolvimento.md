@@ -110,6 +110,7 @@ Na tela de história do filme, o usuário terá total acesso ao resumo, sinopse 
 
 # Curiosidades
 <img width="715" height="1388" alt="WhatsApp Image 2026-09-21 at 20 57 02 (2)" src="https://github.com/user-attachments/assets/137b6dc6-59b8-47d8-a76b-bae14d24e588" />
+
 Na tela de curiosidades, o usuário do aplicativo, conseguirá ver tudo de inusitado do filme, como ele foi produzido, e referências presentes no longa metragem. 
 
 # Créditos
