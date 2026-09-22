@@ -1,0 +1,34 @@
+```json
+[
+{
+    "nome": "História",
+    "ativa": true,
+    "trama": "https://disney-fandom-com.translate.goog/wiki/Honey,_I_Shrunk_the_Kids?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc#Plot",
+    "texto": "Wayne Szalinski é um inventor que trabalha em uma máquina capaz de encolher objetos. Durante uma experiência no sótão, uma bola de beisebol atravessa a janela e aciona acidentalmente o equipamento. O raio atinge Amy e Nick Szalinski e os vizinhos Russ Jr. e Ron Thompson, reduzindo as quatro crianças a poucos centímetros de altura. Como Wayne e Diane não percebem o acidente, as crianças acabam no lixo e são levadas para o quintal, que passa a parecer uma enorme selva. Perdidos entre folhas de grama, gotas de água e objetos gigantes, eles precisam encontrar o caminho de volta para casa. No percurso, enfrentam os aspersores, uma abelha e outros perigos, além de fazer amizade com uma formiga que chamam de Antie. Quando um escorpião ameaça o grupo, Antie tenta protegê-los e acaba morrendo. Enquanto isso, Wayne e Diane procuram pelos filhos e descobrem que a máquina foi ativada pela bola de beisebol. Com a ajuda do cachorro Quark, as crianças conseguem chamar a atenção dos pais. Wayne reconstrói o funcionamento da máquina e devolve todos ao tamanho normal.",
+    "itens": []
+},
+
+{
+    "nome": "Curiosidades",
+    "ativa": true,
+    "curiosidades adoro cinema": "https://www.adorocinema.com/filmes/filme-5408/curiosidades/",
+    "texto": "Querida, Encolhi as Crianças combina comédia, ficção científica e efeitos visuais para transformar um quintal comum em um mundo enorme. A produção usou cenários ampliados, perspectiva forçada e efeitos práticos para fazer os objetos e animais parecerem gigantes.",
+    "itens": [
+        "O filme foi lançado pela Walt Disney Pictures em 1989 e tem cerca de 93 minutos.",
+        "Joe Johnston dirigiu o filme em sua estreia como diretor, depois de trabalhar como ilustrador de efeitos e diretor de arte.",
+        "Foram usados efeitos práticos, modelos em escala e insetos controlados eletronicamente nas cenas de ação.",
+        "O título do filme veio de uma fala de Wayne e substituiu títulos provisórios como Teeny Weenies e The Big Backyard.",
+        "A história foi criada por Stuart Gordon, Brian Yuzna e Ed Naha, com roteiro também de Tom Schulman.",
+        "Rick Moranis interpreta Wayne Szalinski, o inventor responsável pela máquina de encolher.",
+        "A produção foi filmada principalmente em estúdios no México, com cenários construídos para ampliar a sensação de escala.",
+        "A abelha e a formiga foram criadas com uma combinação de modelos, mecanismos controlados e efeitos de câmera.",
+        "A cena do biscoito gigante usa perspectiva forçada para fazer o alimento parecer enorme para as crianças.",
+        "A aventura mistura comédia familiar, ficção científica e referências a filmes clássicos sobre pessoas encolhidas."
+    ]
+},
+{
+    "nome": "Curiosidades 2",
+    "ativa": true,
+    "curiosidades imdb": "https://www.imdb.com/pt/title/tt0097523/trivia/"
+}
+]
